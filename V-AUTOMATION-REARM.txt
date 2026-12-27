@@ -1,0 +1,12 @@
+DAILY MAINTENANCE - RE-ARM NOTE
+
+The daily 04:00 maintenance loop lives inside OpenCode itself, so a fresh
+Windows setup does not carry it over. After running V-Setup.bat, open OpenCode
+and send V this one message:
+
+"re-arm the forge-vault daily maintenance automation exactly as before:
+drift check with auto-attach, append-only prompt version review, key slot
+hygiene with no key values, fresh snapshot on change, three-line report.
+schedule it daily at 04:00 Asia/Kolkata."
+
+V will create it and return the automation id. Nothing else is needed.

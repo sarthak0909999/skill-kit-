@@ -1,0 +1,11 @@
+{
+  "name": "unfiltered-search",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "OpenCode search tool with safe search disabled (Brave / SearXNG / DuckDuckGo Lite).",
+  "exports": {
+    ".": "./index.js"
+  },
+  "dependencies": {}
+}
